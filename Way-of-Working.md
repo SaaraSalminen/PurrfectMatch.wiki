@@ -1,6 +1,6 @@
 # Guthub Way of Working
 
-_*WoW is under development and may include wrong information!_
+_*WoW is under development and may contain wrong information! Free to fix / ask_
 
 ## Branches and commits
 
